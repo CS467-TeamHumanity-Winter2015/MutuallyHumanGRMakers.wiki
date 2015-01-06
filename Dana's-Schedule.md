@@ -8,4 +8,5 @@
 
     4:00-5:15                       4:00-5:15
 
-    **The MWF 9:00-9:50 and T 2:00-4:50 is the BIO 121 class that will probably be dropped
+    **The MWF 9:00-9:50 and T 2:00-4:50 is the BIO 121 class that 
+      will probably be dropped
